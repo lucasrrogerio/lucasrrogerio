@@ -1,4 +1,4 @@
-# Olá, eu sou o Lucas Ferreira 👋
+# Olá, eu sou o Lucas Rogério 👋
 
 **Engenheiro de Software Sênior | Arquitetura Cloud | IA & Agentes Autônomos**
 
